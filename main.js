@@ -72,7 +72,7 @@ const commands = {
   help: () =>
     "Commands:\n  whoami     who am I?\n  projects   what have I built?\n  contact    how to reach me\n  dance      the other passion\n  clear      clear the screen",
   whoami: () =>
-    "Ingeborg Marie Lende\nDeveloper · MSc in mathematics · former teacher · dancer\nBergen, Norway. Available for full-time and part-time roles.",
+    "Ingeborg Marie Lende\nDeveloper · MSc in mathematics · former teacher · dancer\nBergen, Norway. Available for full-time or part-time roles.",
   projects: () =>
     "ManimDanceFormation   Python + Manim     animated dance formations\nCovalent              Java, team of 5   tower defense, SOLID\nScience exam site     HTML/CSS/JS        oral exam preparation\nMinesweeper           Java, team         classic puzzle game",
   contact: () =>

@@ -74,7 +74,7 @@ const commands = {
   whoami: () =>
     "Ingeborg Marie Lende\nDeveloper · MSc in mathematics · former teacher · dancer\nBergen, Norway. Available for full-time roles.",
   projects: () =>
-    "ManimDanceFormation   Python + Manim     animated dance formations\nCovalent              Java, team of 5   tower defense, SOLID\nScience exam site     HTML/CSS/JS        oral exam preparation\nMinesweeper           Java               classic puzzle game",
+    "ManimDanceFormation   Python + Manim     animated dance formations\nCovalent              Java, team of 5   tower defense, SOLID\nScience exam site     HTML/CSS/JS        oral exam preparation\nMinesweeper           Java, team         classic puzzle game",
   contact: () =>
     `Email:    <a href="mailto:${EMAIL}">${EMAIL}</a>\nLinkedIn: <a href="${LINKEDIN}">linkedin.com/in/ingeborg-marie-lende</a>\nGitHub:   <a href="https://github.com/IngeborgMarieLende">github.com/IngeborgMarieLende</a>`,
   dance: () =>

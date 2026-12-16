@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ingeborg Marie Lende</title>
+  <meta name="description" content="Developer with a BSc in computer technology and an MSc in mathematics. Based in Bergen, Norway.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;1,300&family=JetBrains+Mono:wght@400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <!-- ============ HERO ============ -->
+  <header class="hero">
+    <div class="hero-text">
+      <p class="kicker"><span class="star">✦</span> code · mathematics · movement</p>
+      <h1>Ingeborg<br>Marie<br>Lende</h1>
+      <p class="role">Developer &nbsp;·&nbsp; Mathematician &nbsp;·&nbsp; Dancer</p>
+      <div class="meta">
+        <div><span>Based in</span>Bergen, Norway</div>
+        <div><span>Available for</span>Full-time roles</div>
+      </div>
+      <nav class="links">
+        <a href="https://www.linkedin.com/in/ingeborg-marie-lende-93ab81258/">LinkedIn ↗</a>
+        <a href="https://github.com/IngeborgMarieLende">GitHub ↗</a>
+        <a href="mailto:ingeborgmlende@icloud.com">Email ↗</a>
+      </nav>
+    </div>
+    <figure class="hero-photo">
+      <div class="halo"></div>
+      <img src="bilder/portrett.jpg" alt="Ingeborg Marie Lende with her arms raised above her head, black and white portrait">    </figure>
+  </header>
+
+  <div class="layout">
+
+    <!-- ============ FILE TREE ============ -->
+    <aside class="tree" aria-label="Contents">
+      <p class="tree-title">EXPLORER</p>
+      <pre><a href="#top">ingeborg/</a>
+├── <a href="#about">about.md</a>
+├── <span class="dir">projects/</span>
+│   ├── <a href="#manim">manim_dance.py</a>
+│   ├── <a href="#covalent">Covalent.java</a>
+│   ├── <a href="#science">science_exam.html</a>
+│   └── <a href="#todo">TODO.md</a>
+├── <a href="#experience">experience.json</a>
+├── <a href="#education">education.json</a>
+├── <a href="#skills">skills.ts</a>
+└── <a href="#terminal">contact.sh</a></pre>
+    </aside>
+
+    <main>
+
+      <!-- about.md -->
+      <section id="about" class="file">
+        <div class="tab">about.md</div>
+        <div class="about">
+<pre class="code"><span class="h"># About me</span>
+
+<span class="q">&gt; Analytical. Quick learner. Cheers on the team.</span>
+
+I am analytical, I learn fast and I love solving problems,
+whether in code or in mathematics. Two years as a teacher
+taught me to explain complex things simply.
+I thrive in teams, and I like setting up plans
+with milestones and tasks that keep us on track.
+
+<span class="h">## Looking for</span>
+<span class="k">-</span> a permanent position in Bergen
+<span class="k">-</span> software development, data analysis or mathematics</pre>
+          <img class="about-photo" src="bilder/dans.jpg" alt="Ingeborg arching back in a ballet pose, one arm reaching upward" loading="lazy">
+        </div>
+      </section>
+
+      <!-- projects -->
+      <h2 class="section-title"><span>02</span> Selected projects</h2>
+
+      <section id="manim" class="file featured">
+        <div class="tab">projects/manim_dance.py <span class="badge">Featured</span></div>
+        <svg class="formation" viewBox="0 0 400 160" role="img" aria-label="Animation: six dancers moving from a V formation into a line">
+          <line x1="0" y1="150" x2="400" y2="150" class="stage"/>
+          <circle class="d d1" r="6"/><circle class="d d2" r="6"/><circle class="d d3" r="6"/>
+          <circle class="d d4" r="6"/><circle class="d d5" r="6"/><circle class="d d6" r="6"/>
+        </svg>
+<pre class="code"><span class="k">class</span> <span class="f">ManimDanceFormation</span>:
+    <span class="s">"""
+    A tool for performing artists.
+
+    Sets up formations for any number of dancers and
+    animates how they travel from one formation to the
+    next, with support for dynamics and level.
+
+    Where dance, mathematics and programming meet.
+    """</span>
+    stack = [<span class="s">"Python"</span>, <span class="s">"Manim"</span>]</pre>
+        <a class="more" href="https://github.com/IngeborgMarieLende/ManimDanceFormation">→ view code on GitHub</a>
+      </section>
+
+      <section id="covalent" class="file">
+        <div class="tab">projects/Covalent.java</div>
+        <video class="demo" src="video/covalent.mp4" poster="video/covalent-poster.jpg"
+               autoplay muted loop playsinline aria-label="Gameplay from Covalent: enemies walk along a path while towers are placed from cards"></video>
+<pre class="code"><span class="c">/**
+ * Covalent: a tower defense game built by a team of five
+ * at the University of Bergen.
+ *
+ * - modular code, design patterns and SOLID principles
+ * - shared responsibilities, testing and report writing
+ * - my role: task manager and programmer
+ */</span>
+<span class="k">public class</span> <span class="f">Covalent</span> <span class="k">extends</span> <span class="f">TeamProject</span> { }</pre>
+      </section>
+
+      <section id="science" class="file">
+        <div class="tab">projects/science_exam.html</div>
+<pre class="code"><span class="c">&lt;!--
+  A website that helps students prepare for their oral
+  exam in science. Built around what my students
+  actually needed in class.
+--&gt;</span>
+<span class="k">&lt;stack&gt;</span>HTML · CSS · JavaScript<span class="k">&lt;/stack&gt;</span></pre>
+        <a class="more" href="https://ingeborgmarielende.github.io/Naturfag-muntlig-eksamensforberedelser/">→ open the website</a>
+      </section>
+
+      <section id="todo" class="file">
+        <div class="tab">projects/TODO.md</div>
+<pre class="code"><span class="k">- [x]</span> Minesweeper and Tetris in Java <span class="c">// programming courses, UiB</span>
+<span class="k">- [ ]</span> Spotify app for dance training <span class="c">// in progress: frontend, API, auth</span></pre>
+      </section>
+
+      <!-- experience.json -->
+      <h2 class="section-title"><span>03</span> Experience</h2>
+      <section id="experience" class="file">
+        <div class="tab">experience.json</div>
+<pre class="code">[
+  {
+    <span class="p">"role"</span>:  <span class="s">"Teacher of mathematics and science"</span>,
+    <span class="p">"where"</span>: <span class="s">"Åsane vidaregåande skule"</span>,
+    <span class="p">"when"</span>:  <span class="s">"2023–2025"</span>,
+    <span class="p">"about"</span>: <span class="s">"All three upper secondary years, including adapted teaching for inmates through the correctional service"</span>
+  },
+  {
+    <span class="p">"role"</span>:  <span class="s">"Dance teacher"</span>,
+    <span class="p">"where"</span>: <span class="s">"Hildemors Dansesenter"</span>,
+    <span class="p">"when"</span>:  <span class="s">"2018–present"</span>,
+    <span class="p">"about"</span>: <span class="s">"Weekly classes in ballet, jazz, contemporary and children's dance, ages 3 to adult"</span>
+  },
+  {
+    <span class="p">"role"</span>:  <span class="s">"Substitute ballet teacher"</span>,
+    <span class="p">"where"</span>: <span class="s">"Bergen kulturskole and Bergen Dansesenter"</span>,
+    <span class="p">"when"</span>:  <span class="s">"2022–present"</span>
+  },
+  {
+    <span class="p">"role"</span>:  <span class="s">"Science tutor"</span>,
+    <span class="p">"where"</span>: <span class="s">"Realfagshjelpen Bergen"</span>,
+    <span class="p">"when"</span>:  <span class="s">"2019–2022"</span>
+  },
+  {
+    <span class="p">"role"</span>:  <span class="s">"Teacher and organiser"</span>,
+    <span class="p">"where"</span>: <span class="s">"Klepp sommardans, Klepp kulturskole"</span>,
+    <span class="p">"when"</span>:  <span class="s">"2018–2020"</span>,
+    <span class="p">"about"</span>: <span class="s">"Organised up to four weeks of dance courses for teenagers through the municipality"</span>
+  }
+]</pre>
+      </section>
+
+      <!-- education.json -->
+      <h2 class="section-title"><span>04</span> Education</h2>
+      <section id="education" class="file">
+        <div class="tab">education.json</div>
+<pre class="code">[
+  {
+    <span class="p">"degree"</span>: <span class="s">"BSc in Computer Science: Computer Technology"</span>,
+    <span class="p">"where"</span>:  <span class="s">"University of Bergen"</span>,
+    <span class="p">"when"</span>:   <span class="s">"completed December 2026"</span>
+  },
+  {
+    <span class="p">"degree"</span>: <span class="s">"MSc in Mathematics (teacher education)"</span>,
+    <span class="p">"where"</span>:  <span class="s">"University of Bergen"</span>,
+    <span class="p">"when"</span>:   <span class="s">"2017–2023"</span>,
+    <span class="p">"thesis"</span>: <span class="s">"Problem solving and reasoning in mathematics"</span>
+  }
+]</pre>
+      </section>
+
+      <!-- skills.ts -->
+      <h2 class="section-title"><span>05</span> Skills</h2>
+      <section id="skills" class="file">
+        <div class="tab">skills.ts</div>
+<pre class="code"><span class="k">const</span> <span class="f">skills</span> = {
+  languages: [<span class="s">"Python"</span>, <span class="s">"Java"</span>, <span class="s">"TypeScript"</span>, <span class="s">"JavaScript"</span>, <span class="s">"Haskell"</span>, <span class="s">"C"</span>],
+  web:       [<span class="s">"HTML"</span>, <span class="s">"CSS"</span>, <span class="s">"WebAssembly"</span>],
+  tools:     [<span class="s">"Git"</span>, <span class="s">"Manim"</span>, <span class="s">"LaTeX"</span>, <span class="s">"GeoGebra"</span>],
+  speaks:    [<span class="s">"Norwegian"</span>, <span class="s">"English"</span>],} <span class="k">as const</span>;</pre>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- ============ HACKER TERMINAL ============ -->
+  <section id="terminal" class="matrix">
+    <canvas id="rain" aria-hidden="true"></canvas>
+    <div class="matrix-inner">
+      <h2 class="matrix-title">Solves real problems.<br>Cheers on the team.</h2>
+      <div class="term" role="region" aria-label="Interactive terminal">
+        <div class="term-bar"><i></i><i></i><i></i><span>ingeborg@bergen: ~/contact.sh</span></div>
+        <div class="term-body" id="term-out">
+<p>Welcome. Type <b>help</b> to see the commands.</p>
+        </div>
+        <form class="term-line" id="term-form" autocomplete="off">
+          <label for="term-in">ingeborg@bergen:~$</label>
+          <input id="term-in" type="text" spellcheck="false" aria-label="Type a command">
+        </form>
+      </div>
+      <p class="matrix-plain">
+        No terminal needed: <a href="mailto:ingeborgmlende@icloud.com">ingeborgmlende@icloud.com</a> ·
+        <a href="https://www.linkedin.com/in/ingeborg-marie-lende-93ab81258/">LinkedIn</a> ·
+        <a href="https://github.com/IngeborgMarieLende">GitHub</a>
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <span class="mono">IM</span>
+    <p>Built with HTML, CSS and JavaScript · hosted on GitHub Pages</p>
+    <p>Photos: <a href="https://magnusskrede.no/">Magnus Skrede</a> · <a href="https://apexbergen.no/">Apex Bergen</a></p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

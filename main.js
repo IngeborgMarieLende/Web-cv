@@ -99,7 +99,7 @@ form.addEventListener("submit", (e) => {
   print(`ingeborg@bergen:~$ ${safe}`, "cmd");
   const name = raw.toLowerCase().split(/\s+/)[0];
   if (name === "clear") { out.innerHTML = ""; return; }
-  const fn = commands[name];
+  const fn = Object.hasOwn(commands, name) ? commands[name] : null;
   print(fn ? fn() : `command not found: ${safe}. Try <b>help</b>.`);
 });
 
